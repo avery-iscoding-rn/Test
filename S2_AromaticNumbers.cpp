@@ -1,6 +1,7 @@
 //Aromatic Numbers S2 CCC problem
-//Avery McLaughlin
-//December 18 2025
+//Avery Cameron McLaughlin
+//December 18th 2025
+
 
 #include <iostream>
 #include <algorithm>
